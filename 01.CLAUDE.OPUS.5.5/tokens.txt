@@ -1,0 +1,10 @@
+Sur 9 requêtes, j'ai consommé environ 1,63 million de tokens en entrée et 31 664 en sortie. Presque toute l'entrée provenait du cache :
+
+1 573 712 tokens relus depuis le cache
+59 356 tokens écrits dans le cache
+18 tokens d'entrée normale
+Mes instructions (environ la moitié) : à chaque requête, je relis les mêmes consignes et la liste des outils. C'est ce qui pèse le plus, même si une relecture depuis le cache coûte environ dix fois moins cher.
+La conversation (environ 19 %) : il s'agit surtout de mes réponses et de ma réflexion sur la physique. Votre message ne compte presque pas.
+Le reste (environ 18 %) : c'est principalement l'écriture du fichier C++, qui est long. La compilation, les tests et l'envoi des fichiers ont peu compté.
+La recherche web (environ 12 %) : elle a servi à retrouver votre papier et les formules de Choi et al.
+
